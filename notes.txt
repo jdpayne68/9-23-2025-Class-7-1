@@ -1,0 +1,23 @@
+Command Line with Rob
+class 7 - 9/23/25
+topic = command line, file management, and GitHub
+goal for today = upload sample files from your computer to a GitHub repo, using Git
+Bash (Windows) or Terminal (Mac/Linux)
+
+notes:
+- no 3+ week access to Cali, if you don't understand the command line, file
+management, and Github
+- no command line, file management, or GitHub, no cloud money
+- no cloud money, no passport
+- no passport, keshia will meet you at the back of publix with some burnt chicken
+wings (flats, drums, and ends) and ranch with weave hair in it
+
+
+Navigate to: This PC > Windows (C:) › Users › test › Documents › TheoWAF › class7 › AWS
+Commands
+pwd = print working directory (the folder that you're in now - it's your Point A)
+ls = list
+cd . . will take you up a level
+clear= clears out the screen
+tab = auto completion
+touch = make a file
